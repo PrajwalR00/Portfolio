@@ -467,7 +467,7 @@ window.PORTFOLIO_DATA = {
       detail: "Multi-clip timeline assembly, audio balancing, and cinematic cuts on the go."
     },
     {
-      name: "Adobe Lightroom",
+      name: "Adobe Lightroom Mobile",
       category: "Color Grading & Stills",
       detail: "Tonal curves, selective color work, split-toning, and consistent travel aesthetics."
     },
